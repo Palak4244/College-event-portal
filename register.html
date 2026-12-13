@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ABES FEST 2026 college festival portal: events, schedule, registration and gallery.">
+  <title>Register | ABES FEST 2026</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="logo" href="index.html">ABES <span>FEST</span> 2026</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menu</button>
+      <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="events.html#schedule">Schedule</a></li>
+          <li><a href="register.html" aria-current="page">Register</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="index.html#announcements">Announcements</a></li>
+          <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banner">
+      <div class="container">
+        <h1>Event Registration</h1>
+        <p>Fill in your details to get a registration ID.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <p class="demo-note"><strong>Frontend demonstration:</strong> details are stored in localStorage, which is storage inside your own browser. It is not a secure central registration database, and the organisers do not receive your entry.</p>
+        <div class="two-col">
+          <form class="form" id="register-form">
+            <div class="form-grid">
+          <div class="field">
+            <label for="fullName">Full Name *</label>
+            <input type="text" id="fullName" name="fullName" required autocomplete="name">
+            <span class="error" id="fullName-error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="email">College Email *</label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@college.example">
+            <span class="error" id="email-error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="enrollment">Enrollment Number *</label>
+            <input type="text" id="enrollment" name="enrollment" required>
+            <span class="error" id="enrollment-error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" required inputmode="numeric" maxlength="10" autocomplete="tel-national">
+            <span class="error" id="phone-error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="branch">Branch *</label>
+            <select id="branch" name="branch" required><option value="">Select branch</option><option>CSE</option><option>CSE (AI &amp; ML)</option><option>Information Technology</option><option>Electronics and Communication</option><option>Electrical</option><option>Mechanical</option><option>Civil</option><option>Other</option></select>
+            <span class="error" id="branch-error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="year">Year *</label>
+            <select id="year" name="year" required><option value="">Select year</option><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option></select>
+            <span class="error" id="year-error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="event">Select Event *</label>
+            <select id="event" name="event" required><option value="">Select event</option></select>
+            <span class="error" id="event-error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="gender">Gender (optional)</label>
+            <select id="gender" name="gender"><option value="">Prefer not to say</option><option>Female</option><option>Male</option><option>Other</option></select>
+            <span class="error" id="gender-error" aria-live="polite"></span>
+          </div>
+              <div class="field full">
+                <label class="check" for="terms"><input type="checkbox" id="terms" name="terms" required> <span>I accept the terms and conditions: my details are correct, and I will follow the event rules and carry my college ID. *</span></label>
+                <span class="error" id="terms-error" aria-live="polite"></span>
+              </div>
+            </div>
+            <button class="btn" type="submit">Submit Registration</button>
+          </form>
+          <aside>
+            <h2>My registrations</h2>
+            <p class="muted" id="no-registrations">No registrations saved in this browser yet.</p>
+            <div class="stack" id="registration-list"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="success-dialog" aria-labelledby="success-title">
+    <div class="dialog-body">
+      <h2 id="success-title">🎉 Registration successful!</h2>
+      <p><strong id="success-name"></strong>, you are registered for <strong id="success-event"></strong>.</p>
+      <p class="reg-id" id="success-id"></p>
+      <p class="muted" id="success-storage"></p>
+      <button class="btn" type="button" id="success-close">Done</button>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid">
+        <div>
+          <h3>ABES FEST 2026</h3>
+          <p class="muted">Celebrate Talent. Create Memories.</p>
+        </div>
+        <div>
+          <h3>Quick links</h3>
+          <ul>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Venue</h3>
+          <p class="muted">ABES Engineering College<br>Ghaziabad, Uttar Pradesh</p>
+        </div>
+      </div>
+      <p class="copyright">Student project demonstration. Not an official ABES Engineering College website.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

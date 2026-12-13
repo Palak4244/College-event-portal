@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ABES FEST 2026 college festival portal: events, schedule, registration and gallery.">
+  <title>Events | ABES FEST 2026</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="logo" href="index.html">ABES <span>FEST</span> 2026</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menu</button>
+      <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html" aria-current="page">Events</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="index.html#announcements">Announcements</a></li>
+          <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banner">
+      <div class="container">
+        <h1>Events</h1>
+        <p>Pick a category, view the details and register.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="toolbar" id="category-filters" aria-label="Filter events by category"></div>
+        <div class="grid" id="event-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section alt" id="schedule">
+      <div class="container">
+        <p class="kicker">Plan your day</p>
+        <h2>Event schedule</h2>
+        <table class="schedule">
+          <thead>
+            <tr><th scope="col">Event</th><th scope="col">Date</th><th scope="col">Starts</th><th scope="col">Ends</th><th scope="col">Venue</th></tr>
+          </thead>
+          <tbody id="schedule-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="event-dialog" aria-labelledby="dialog-title"></dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid">
+        <div>
+          <h3>ABES FEST 2026</h3>
+          <p class="muted">Celebrate Talent. Create Memories.</p>
+        </div>
+        <div>
+          <h3>Quick links</h3>
+          <ul>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Venue</h3>
+          <p class="muted">ABES Engineering College<br>Ghaziabad, Uttar Pradesh</p>
+        </div>
+      </div>
+      <p class="copyright">Student project demonstration. Not an official ABES Engineering College website.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

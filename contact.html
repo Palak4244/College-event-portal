@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ABES FEST 2026 college festival portal: events, schedule, registration and gallery.">
+  <title>Contact | ABES FEST 2026</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="logo" href="index.html">ABES <span>FEST</span> 2026</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menu</button>
+      <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="events.html#schedule">Schedule</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="index.html#announcements">Announcements</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="banner">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Questions about events or registration? Reach the organising team.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container two-col">
+        <form class="form" id="contact-form">
+          <div class="field">
+            <label for="name">Name *</label>
+            <input type="text" id="name" name="fullName" required autocomplete="name">
+            <span class="error" id="name-error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+            <span class="error" id="email-error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <span class="error" id="message-error" aria-live="polite"></span>
+          </div>
+          <button class="btn" type="submit">Send Message</button>
+        </form>
+        <aside class="stack">
+          <article class="notice">
+            <h3>Organising team</h3>
+            <p>Faculty Coordinator: [Name]<br>Student Coordinator: [Name]<br>Technical and Cultural Committees</p>
+          </article>
+          <article class="notice">
+            <h3>College</h3>
+            <p>ABES Engineering College<br>Ghaziabad, Uttar Pradesh</p>
+          </article>
+          <article class="notice">
+            <h3>Email and phone</h3>
+            <p>Email: [fest-email@example.com]<br>Phone: [+91 XXXXX XXXXX]</p>
+          </article>
+          <div class="actions">
+            <button class="chip" type="button" data-social="Instagram">Instagram</button>
+            <button class="chip" type="button" data-social="Facebook">Facebook</button>
+            <button class="chip" type="button" data-social="YouTube">YouTube</button>
+            <button class="chip" type="button" data-social="LinkedIn">LinkedIn</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid">
+        <div>
+          <h3>ABES FEST 2026</h3>
+          <p class="muted">Celebrate Talent. Create Memories.</p>
+        </div>
+        <div>
+          <h3>Quick links</h3>
+          <ul>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Venue</h3>
+          <p class="muted">ABES Engineering College<br>Ghaziabad, Uttar Pradesh</p>
+        </div>
+      </div>
+      <p class="copyright">Student project demonstration. Not an official ABES Engineering College website.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

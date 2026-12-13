@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ABES FEST 2026 college festival portal: events, schedule, registration and gallery.">
+  <title>Home | ABES FEST 2026</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="logo" href="index.html">ABES <span>FEST</span> 2026</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menu</button>
+      <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="events.html#schedule">Schedule</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="#announcements">Announcements</a></li>
+          <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="kicker">ABES Engineering College · 28–30 December 2026</p>
+        <h1>ABES FEST 2026</h1>
+        <p class="tagline">Celebrate Talent. Create Memories.</p>
+        <div class="countdown" id="countdown" aria-label="Time left until the festival"></div>
+        <p id="countdown-message"></p>
+        <div class="actions">
+          <a class="btn" href="register.html">Register Now</a>
+          <a class="btn btn-outline" href="events.html">Explore Events</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <p class="kicker">About the festival</p>
+        <h2>Three days of talent and celebration</h2>
+        <p class="muted">ABES FEST 2026 brings students together for technical contests, cultural performances, literary battles and gaming. Come to compete, cheer for your friends and make memories.</p>
+        <div class="stats">
+          <div><strong>3</strong>Festival days</div>
+          <div><strong>8</strong>Events</div>
+          <div><strong>5</strong>Categories</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="featured">
+      <div class="container">
+        <p class="kicker">Don’t miss</p>
+        <h2>Featured events</h2>
+        <div class="grid" id="featured-events"></div>
+      </div>
+    </section>
+
+    <section class="section" id="announcements">
+      <div class="container">
+        <p class="kicker">Stay updated</p>
+        <h2>Announcements</h2>
+        <div class="grid" id="announcement-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="event-dialog" aria-labelledby="dialog-title"></dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="grid">
+        <div>
+          <h3>ABES FEST 2026</h3>
+          <p class="muted">Celebrate Talent. Create Memories.</p>
+        </div>
+        <div>
+          <h3>Quick links</h3>
+          <ul>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Venue</h3>
+          <p class="muted">ABES Engineering College<br>Ghaziabad, Uttar Pradesh</p>
+        </div>
+      </div>
+      <p class="copyright">Student project demonstration. Not an official ABES Engineering College website.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
